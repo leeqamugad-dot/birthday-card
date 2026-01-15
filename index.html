@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shona Begum jaan ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', sans-serif;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        overflow: hidden;
+    }
+
+    /* Intro Screen */
+    .intro {
+        position: fixed;
+        inset: 0;
+        background: linear-gradient(135deg, #ff5f9e, #ff85b3);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 10;
+        padding: 25px;
+        animation: fadeIn 2s ease;
+    }
+
+    .intro h1 {
+        font-size: 2.2em;
+        margin-bottom: 20px;
+    }
+
+    .shayari {
+        font-size: 1.1em;
+        line-height: 1.7;
+        margin-bottom: 30px;
+        max-width: 400px;
+    }
+
+    .tap-btn {
+        padding: 14px 30px;
+        border-radius: 30px;
+        background: white;
+        color: #ff4f81;
+        font-size: 1.05em;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+    }
+
+    /* Main Card */
+    .card {
+        display: none;
+        background: rgba(255,255,255,0.18);
+        padding: 30px 20px;
+        border-radius: 20px;
+        max-width: 420px;
+        width: 100%;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+        animation: fadeUp 1.5s ease;
+    }
+
+    .heart {
+        font-size: 3em;
+        animation: beat 1s infinite;
+        margin-bottom: 10px;
+    }
+
+    h1 { font-size: 2.1em; margin-bottom: 5px; }
+    h2 { font-size: 1.3em; font-weight: normal; margin-bottom: 20px; }
+
+    p {
+        font-size: 1.05em;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    @keyframes beat {
+        0%,100% { transform: scale(1); }
+        50% { transform: scale(1.25); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(40px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Romantic Music -->
+<audio id="music" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 💕 Intro Screen -->
+<div class="intro" id="intro">
+    <h1>For My Love ❤️</h1>
+
+    <div class="shayari">
+        🌸  
+        *Tum muskurati ho toh din ban jaata hai,*  
+        *Tum paas hoti ho toh dil chain paata hai,*  
+        *Aaj ka din sirf tumhara hai jaan,*  
+        *Kyunki meri duniya tum se hi saj jaati hai.*  
+        🌸
+    </div>
+
+    <button class="tap-btn" onclick="openCard()">💖 Tap to Open 💖</button>
+</div>
+
+<!-- 💝 Main Birthday Card -->
+<div class="card" id="card">
+    <div class="heart">❤️</div>
+
+    <h1>Happy Birthday</h1>
+    <h2>Shona Begum jaan 💕</h2>
+
+    <p>
+        Aaj woh din hai jab meri duniya mein
+        sabse khoobsurat roshni aayi thi — **tum**.
+    </p>
+
+    <p>
+        Tum meri dua, meri mohabbat,
+        aur meri zindagi ka sabse haseen hissa ho.
+    </p>
+
+    <p>
+        Khuda tumhein hamesha khush rakhe,
+        aur mujhe tumhara saath 🤍
+    </p>
+
+    <p><strong>— Yours forever 💖</strong></p>
+</div>
+
+<script>
+function openCard() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("card").style.display = "block";
+    document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
